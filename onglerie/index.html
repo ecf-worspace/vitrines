@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glossy Nails Studio | Onglerie</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#ec4899',
+            secondary: '#f472b6'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-pink-50 text-gray-800">
+
+<!-- HERO -->
+<section class="relative">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFnG2fQQhH0LUXI3TNGoRq1tJgZir8frNWeF6dmd3i6A&s=10" alt="" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-white/90"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6 py-24">
+    <h1 class="text-4xl md:text-5xl font-bold mb-6 text-primary">
+      Glossy <span class="text-gray-800">Nails Studio</span>
+    </h1>
+    <p class="text-lg mb-8">
+      Sublimez vos mains et vos pieds avec élégance.
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-4">
+      <a href="https://wa.me/50933377934"
+         target="_blank"
+         class="inline-block bg-primary text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-pink-600 transition text-center">
+        💬 WhatsApp
+      </a>
+
+      <a href="tel:+50941704583"
+         class="inline-block bg-secondary text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-pink-500 transition text-center">
+        📞 Appel direct
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- À PROPOS -->
+<section class="py-20">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTeR79SnLD9cZP4MnPSIlxE2HI4xYCX117b54NvPI60Q&s=10" alt="" class="rounded-2xl object-cover h-64 w-full">
+
+    <div>
+      <h2 class="text-3xl font-bold mb-6 text-primary">
+        À propos du salon
+      </h2>
+      <p class="text-lg text-gray-600">
+        Glossy Nails Studio est spécialisé dans la beauté des mains et des pieds,
+        avec des techniques modernes et des produits de qualité.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRESTATIONS -->
+<section class="bg-white py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-12 text-center text-primary">
+      Nos prestations
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-pink-50 rounded-xl shadow p-6">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQXZNF97OIlGb9hcb8vPU6PjqSc03bfxP-NmVDtHZZA&s=10" alt="" class="h-40 w-full object-cover rounded-lg mb-4">
+        <h3 class="font-bold text-xl mb-2">Manucure simple</h3>
+        <p class="text-gray-600">Nettoyage, limage et vernis.</p>
+      </div>
+
+      <div class="bg-pink-50 rounded-xl shadow p-6">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFrAoVNG9zp8B_4ghKudHUEKghGVgKrNgcZfwlj08dKA&s=10" alt="" class="h-40 w-full object-cover rounded-lg mb-4">
+        <h3 class="font-bold text-xl mb-2">Pose gel / acrylique</h3>
+        <p class="text-gray-600">Extensions modernes et résistantes.</p>
+      </div>
+
+      <div class="bg-pink-50 rounded-xl shadow p-6">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7C7A9dCm7qGVb9E731zMKL-O-wLboE19l1y4LgJI-gw&s=10" alt="" class="h-40 w-full object-cover rounded-lg mb-4">
+        <h3 class="font-bold text-xl mb-2">Pédicure</h3>
+        <p class="text-gray-600">Soin complet des pieds.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HORAIRES -->
+<section class="bg-primary text-white py-20">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-8">
+      Horaires d’ouverture
+    </h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-lg">
+      <div>Lundi – Vendredi</div><div>09h00 – 18h00</div>
+      <div>Samedi</div><div>09h00 – 16h00</div>
+      <div>Dimanche</div><div>Fermé</div>
+      <div>Contact</div><div>WhatsApp / Appel</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA + QR CODE -->
+<section class="bg-secondary text-white py-20 text-center">
+  <h2 class="text-3xl font-bold mb-6">
+    Prenez rendez-vous dès aujourd’hui
+  </h2>
+  <p class="mb-8 text-lg">
+    Scannez le QR code ou contactez-nous directement.
+  </p>
+
+  <!-- QR CODE -->
+  <img
+    src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https://wa.me/50933377934"
+    alt="QR Code WhatsApp Glossy Nails"
+    class="mx-auto mb-8 bg-white p-4 rounded-xl"
+  >
+
+  <div class="flex flex-col sm:flex-row gap-4 justify-center">
+    <a href="https://wa.me/50933377934"
+       target="_blank"
+       class="inline-block bg-white text-secondary px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition">
+      💬 WhatsApp
+    </a>
+
+    <a href="tel:+50941704583"
+       class="inline-block bg-black text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-900 transition">
+      📞 Appel direct
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-400 py-6 text-center">
+  © 2026 Glossy Nails Studio – Tous droits réservés
+</footer>
+
+</body>
+</html>

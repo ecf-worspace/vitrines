@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrightFuture Academy | École Moderne</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1d4ed8',   /* bleu éducation */
+            secondary: '#16a34a'  /* vert réussite */
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- HERO -->
+<section class="relative"
+  style="background-image:url('https://cdn.pixabay.com/photo/2016/03/26/13/09/books-1281581_1280.jpg'); background-size:cover; background-position:center;">
+  <div class="absolute inset-0 bg-white/90"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-bold mb-6 text-primary">
+        BrightFuture <span class="text-gray-800">Academy</span>
+      </h1>
+      <p class="text-lg mb-8">
+        Une éducation solide pour préparer l’avenir de vos enfants.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="https://wa.me/50933377934?text=Bonjour%20BrightFuture%20Academy%2C%20je%20souhaite%20avoir%20des%20informations."
+           target="_blank"
+           class="inline-block bg-primary text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-blue-700 transition text-center">
+          💬 WhatsApp
+        </a>
+
+        <a href="tel:+50941704583"
+           class="inline-block bg-secondary text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-green-700 transition text-center">
+          📞 Appel direct
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRÉSENTATION -->
+<section class="py-20">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+    <img src="https://static.wixstatic.com/media/c04602_7b74b8ded1434683aa9b2082c6f13da1~mv2.jpg/v1/fill/w_640,h_484,al_t,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/c04602_7b74b8ded1434683aa9b2082c6f13da1~mv2.jpg"
+         loading="lazy"
+         class="rounded-2xl object-cover h-64 w-full">
+
+    <div>
+      <h2 class="text-3xl font-bold mb-6 text-primary">
+        Notre mission
+      </h2>
+      <p class="text-lg text-gray-600">
+        Offrir une éducation de qualité, encadrée par des enseignants qualifiés,
+        dans un environnement sûr et motivant.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- NIVEAUX -->
+<section class="bg-gray-100 py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-12 text-center text-primary">
+      Nos niveaux d’enseignement
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8 text-center">
+
+      <div class="bg-white rounded-xl shadow p-6">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_vILxfN3ONpU_JzN0fWhWTM2md5U1ZxaRYzUJnaBozFTh5zGpzqK0oVSw&s=10"
+             loading="lazy"
+             class="h-40 w-full object-cover rounded-lg mb-4">
+        <h3 class="font-bold text-xl mb-2">Préscolaire</h3>
+        <p class="text-gray-600">
+          Apprentissage par le jeu et l’éveil.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-6">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWnkQK1ATmeiS9ug_UBCA5_FEI97tZHvRAvDWeo8Y3ng&s=10"
+             loading="lazy"
+             class="h-40 w-full object-cover rounded-lg mb-4">
+        <h3 class="font-bold text-xl mb-2">Fondamental</h3>
+        <p class="text-gray-600">
+          Bases solides en lecture, mathématiques et sciences.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-6">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkLxje6zUTeiE3qbqHOGnBCKJeqqDyb1dQgBMiYYVoliG0z3QqsN_UlnA&s=10"
+             loading="lazy"
+             class="h-40 w-full object-cover rounded-lg mb-4">
+        <h3 class="font-bold text-xl mb-2">Secondaire</h3>
+        <p class="text-gray-600">
+          Préparation aux examens et à l’université.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HORAIRES -->
+<section class="bg-primary text-white py-20">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-8">
+      Horaires de cours
+    </h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-lg">
+      <div>Lundi – Vendredi</div><div>08h00 – 15h00</div>
+      <div>Samedi</div><div>Activités éducatives</div>
+      <div>Dimanche</div><div>Fermé</div>
+      <div>Contact</div><div>WhatsApp / Appel</div>
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI NOUS -->
+<section class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-12 text-center text-primary">
+      Pourquoi choisir BrightFuture Academy ?
+    </h2>
+
+    <div class="grid md:grid-cols-4 gap-6 text-center text-lg">
+      <div>✔️ Enseignants qualifiés</div>
+      <div>✔️ Discipline et encadrement</div>
+      <div>✔️ Suivi des élèves</div>
+      <div>✔️ Environnement sécurisé</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA + QR -->
+<section class="bg-secondary text-white py-20 text-center">
+  <h2 class="text-3xl font-bold mb-6">
+    Inscriptions ouvertes
+  </h2>
+  <p class="mb-8 text-lg">
+    Contactez-nous dès maintenant pour inscrire votre enfant.
+  </p>
+
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/50933377934"
+       class="mx-auto mb-8 bg-white p-4 rounded-xl"
+       alt="QR Code WhatsApp École">
+
+  <div class="flex flex-col sm:flex-row gap-4 justify-center">
+    <a href="https://wa.me/50933377934"
+       target="_blank"
+       class="inline-block bg-white text-secondary px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition">
+      💬 WhatsApp
+    </a>
+
+    <a href="tel:+50941704583"
+       class="inline-block bg-black text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-900 transition">
+      📞 Appel direct
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-400 py-6 text-center">
+  © 2026 BrightFuture Academy – Tous droits réservés
+</footer>
+
+</body>
+</html>

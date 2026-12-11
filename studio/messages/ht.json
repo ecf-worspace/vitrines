@@ -1,0 +1,318 @@
+{
+  "Seo": {
+    "home": {
+      "title": "Gincoder | Ekspè Devlopè Web & IA Endepandan",
+      "description": "Transfòme vizyon ou an reyalite ak Gincoder, yon gwo devlopè web endepandan ak enjenyè IA. Espesyalize nan sit Next.js pèfòmans wo ak solisyon IA pèsonalize.",
+      "keywords": "Devlopè Web Endepandan, Devlopè Next.js, Enjenyè IA, Devlopè React, Anboche Devlopè Ayiti, Aplikasyon Web Pèsonalize, Gincoder"
+    },
+    "services": {
+      "title": "Sèvis | Devlopman Web Pèsonalize & Solisyon IA pa Gincoder",
+      "description": "Eksplore yon seri sèvis dijital konplè: sit wèb pèfòmans wo, otomatizasyon ak IA, fonksyonalite pèsonalize, ak plis ankò. An nou bati pwojè ou a.",
+      "keywords": "Sèvis Devlopman Web, Otomatizasyon IA, Aplikasyon Web Pèsonalize, Sit Vitrin, Bòt Telegram, Script Python, Sèvis Gincoder"
+    },
+    "generateImages": {
+      "title": "Jeneratè Imaj IA",
+      "description": "Jenere imaj pwojè avèk IA."
+    }
+  },
+  "Navigation": {
+    "home": "Akèy",
+    "portfolio": "Pòtfolyo",
+    "services": "Sèvis",
+    "about": "Apwopo",
+    "process": "Pwosesis",
+    "faq": "FAQ"
+  },
+  "Header": {
+    "contactMe": "An n Pale"
+  },
+  "Footer": {
+    "builtBy": "Kreye pa",
+    "rightsReserved": ". © {currentYear} Tout dwa rezève."
+  },
+  "HomePage": {
+    "heroBadge": "Devlopè Web & IA Endepandan",
+    "heroTitle": "Ou gen yon vizyon. Mwen gen kòd la pou fè l tounen reyalite.",
+    "heroSubtitle": "Bonjou, mwen se Gincoder. Yon devlopè web endepandan ki baze an Ayiti, k ap kreye sit entènèt estrawòdinè, pèfòmans wo ak solisyon IA ki atire epi konvèti. Pare pou kite mak ou?",
+    "typewriter": {
+      "static": "MWEN EDE ANTREPRIZ YO",
+      "words": [
+        "BATI SIT PÈFÒMANS WO.",
+        "FÈ VIZYON TOUNEN REYALITE.",
+        "DEVLOPE SOLISYON IA PÈSONALIZE."
+      ]
+    },
+    "contactMethods": {
+      "whatsapp": "Kontakte m sou WhatsApp",
+      "facebook": "Jwenn mwen sou Facebook",
+      "email": "Voye yon imèl",
+      "instagram": "Swiv mwen sou Instagram"
+    },
+     "about": {
+      "badge": "Kiyès mwen ye",
+      "title": "Soti nan Kòd rive nan Kreyasyon: Vwayaj Devlopè Mwen",
+      "p1": "Mwen se yon devlopè pasyone e oryante sou rezilta, ki gen talan pou transfòme pwoblèm konplèks an eksperyans dijital elegant ak fasil pou itilize. Vwayaj mwen nan teknoloji te kòmanse avèk yon gwo kiryozite pou konprann kijan bagay yo mache, ki te vin tounen yon gwo pasyon pou konstwi sitwèb solid ak aplikasyon entèlijan.",
+      "p2": "Baze an Ayiti, mwen pote yon pèspektiv inik ak yon detèminasyon san fay pou m livre pwodwi dijital klas mondyal. Ekspètiz mwen chita sou stack wèb modèn lan, espesyalman Next.js ak React pou konstwi frontend ultra-rapid, ak Genkit pou entegre kapasite IA pwisan. Mwen pa sèlman ekri kòd; mwen konstwi solisyon ki pèmèt kwasans ak rezoud pwoblèm reyèl pou kliyan mwen yo.",
+      "cta": "Eksplore Sèvis Mwen Yo"
+    },
+    "skills": {
+      "frontend": {
+        "title": "Devlopman Frontend",
+        "description": "React, Next.js, TypeScript, TailwindCSS"
+      },
+      "ai": {
+        "title": "IA & Otomatizasyon",
+        "description": "Genkit, Python, Bòt Telegram/Discord"
+      },
+      "design": {
+        "title": "UI/UX & Konsepsyon",
+        "description": "ShadCN, Figma, Konsepsyon Adaptab"
+      },
+      "seo": {
+        "title": "SEO & Pèfòmans",
+        "description": "SEO Teknik, Core Web Vitals, Analytics"
+      }
+    },
+    "process": {
+      "badge": "Metòd Mwen",
+      "title": "Yon Plan pou Siksè",
+      "subtitle": "Pwosesis mwen an baze sou klète, kolaborasyon, ak yon angajman pou bon jan kalite, ki asire siksè pwojè ou a depi nan kòmansman jiska lafen.",
+      "step1": {
+        "title": "Dekouvèt & Estrateji",
+        "description": "Nou kòmanse pa yon analiz pwofon sou objektif ou, odyans ou, ak defi ou yo pou defini yon plan klè pou pwojè a."
+      },
+      "step2": {
+        "title": "Konsepsyon & Devlopman",
+        "description": "Mwen kreye yon konsepsyon pafè epi ekri kòd pwòp, ki ka evolye, pou fè vizyon an tounen reyalite, avèk pwen regilye."
+      },
+      "step3": {
+        "title": "Tès & Amelyorasyon",
+        "description": "Tès rigourè sou tout aparèy asire yon eksperyans san fot. Mwen amelyore chak detay dapre fidbak yo."
+      },
+      "step4": {
+        "title": "Lansman & Sipò",
+        "description": "Apre yon deplwaman san pwoblèm, mwen bay sipò kontinyèl pou asire sit ou a fonksyone san fay epi kontinye evolye."
+      }
+    },
+    "portfolioBadge": "Travay Mwen",
+    "portfolioTitle": "Mond Dijital Mwen Fòje",
+    "portfolioSubtitle": "Eksplore eksperyans dijital mwen te bay lavi—chak pwojè se yon istwa kolaborasyon ak kòd.",
+    "portfolioCta": "Plis sou Sit Multi-Sèvis Mwen an",
+    "portfolioCtaLink": "https://gincoder.online",
+    "servicesTitle": "Vizyon Ou, Fòje ak Ekspètiz nan Kòd",
+    "servicesSubtitle": "Mwen ofri yon seri sèvis konplè pou konstwi prezans dijital ou de A a Z, soti nan sit e-commerce elegant rive nan pòtfolyo dinamik.",
+    "moreAboutMe": "Apwopo & Plizyè Sèvis",
+     "faq": {
+      "badge": "Kesyon?",
+      "title": "Kesyon yo poze souvan",
+      "subtitle": "Ou gen kesyon? Mwen gen repons. Men kèk kesyon moun poze souvan sou pwosesis ak sèvis mwen yo.",
+      "q1": {
+        "question": "Konbyen tan yon nouvo pwojè sitwèb pran anjeneral?",
+        "answer": "Yon sit vitrin tipik pran anviwon 1 a 3 semèn soti nan premye apèl dekouvèt nou an rive nan lansman. Aplikasyon ki pi konplèks, tankou yon app wèb pèsonalize ak kont itilizatè, ka pran 4 a 8 semèn. Dire final la depann de grandè pwojè a, konpleksite li, ak vitès ou voye kontni ak fidbak ban mwen."
+      },
+      "q2": {
+        "question": "Èske ou ofri sèvis pou kliyan ki pa an Ayiti?",
+        "answer": "Absoliman! Bote devlopman wèb la se nati mondyal li. Mwen travay ak kliyan toupatou nan mond lan. Nou ka kominike pa imèl, WhatsApp, oswa apèl videyo pou asire yon kolaborasyon san pwoblèm kèlkeswa kote ou ye."
+      },
+      "q3": {
+        "question": "Ki sa ki fè ou diferan de lòt devlopè yo?",
+        "answer": "Mwen konbine ekspètiz teknik ak yon gwo konsantrasyon sou objektif biznis. Mwen pa sèlman bati sa yo mande m; mwen travay an patenarya avèk ou pou m konprann objektif ou yo epi bati yon solisyon ki bay rezilta reyèl e ki mezirab. Konpetans mwen nan devlopman wèb modèn (Next.js) ak teknoloji IA k ap monte (Genkit) pèmèt mwen kreye pwodwi vrèman inovatè e ki pare pou lavni."
+      },
+      "q4": {
+        "question": "Ki kalite sipò ou ofri apre pwojè a fin lanse?",
+        "answer": "Mwen ofri yon peryòd 30 jou sipò gratis apre lansman pou m korije nenpòt erè oswa pwoblèm ki ka parèt. Apre sa, mwen ofri plan antretyen mansyèl fleksib pou jere mizajou, verifikasyon sekirite, ak ti ajoute fonksyonalite pou kenbe sit ou a an pafè kondisyon."
+      }
+    }
+  },
+  "ProjectCard": {
+    "viewSite": "Gade Sit la"
+  },
+  "Projects": {
+    "restaurant": {
+      "title": "Vitrin Restoran",
+      "description": "Yon sit entènèt vitrin modèn ak elegant pou yon restoran goumè, ki prezante meni, rezèvasyon, ak yon galri."
+    },
+    "boutique": {
+      "title": "Vitrin Boutik",
+      "description": "Yon sit vitrin chik pou yon boutik alamòd, ki mete aksan sou dènye koleksyon yo ak istwa mak la."
+    },
+    "barber": {
+      "title": "Sit Vitrin Babiye",
+      "description": "Yon sit entènèt vitrin élégance ak fasil pou itilize pou yon boutik babiye modèn, avèk lis sèvis ak anrjistreman randevou."
+    },
+    "clinique": {
+      "title": "Vitrin Klinik Medikal",
+      "description": "Yon sit entènèt vitrin pwofesyonèl pou yon klinik medikal, ki bay enfòmasyon sou sèvis ak anplwaye yo."
+    },
+    "ecole": {
+      "title": "Sit Vitrin Lekòl",
+      "description": "Yon sit vitrin pou yon etablisman edikatif, ki detaye kou ak enfòmasyon sou enskripsyon."
+    },
+    "formation": {
+      "title": "Vitrin Fòmasyon",
+      "description": "Yon sit vitrin ki prezante kou anliy ak an pèsòn nan yon sant fòmasyon."
+    },
+    "eglise": {
+      "title": "Sit Kominote Legliz",
+      "description": "Yon sit entènèt vitrin akeyan pou yon legliz, ki pataje orè evènman, prèch, ak nouvèl kominote a."
+    },
+    "onglerie": {
+      "title": "Sit Vitrin Salon Zong",
+      "description": "Yon sit vitrin elegant pou yon salon zong, ki montre sèvis, yon pòtfolyo, ak opsyon anrjistreman."
+    },
+    "particulier": {
+      "title": "Pwofesyonèl Plizyè Metye",
+      "description": "Yon sit vitrin pou yon pwofesyonèl ki ofri plizyè sèvis tankou plonbri, elektrisite, ak lòt ankò."
+    }
+  },
+  "LocaleSwitcher": {
+    "label": "Chanje lang",
+    "en": "Angle",
+    "fr": "Franse",
+    "ht": "Kreyòl Ayisyen"
+  },
+  "ServicesPage": {
+    "title": "Sèvis Dijital pou Pouse Biznis Ou Anlè",
+    "subtitle": "Soti nan sit wèb ultra-rapid rive nan otomatizasyon entèlijan, mwen bay solisyon dijital pèsonalize ki fèt pou ankouraje kwasans, efikasite, ak angajman itilizatè. An nou bati yon bagay remakab.",
+    "priceDisclaimer": "Tanpri sonje ke pri ki afiche yo se estimasyon. Pri final la ap detèmine apre apèl dekouvèt nou an epi li pral depann de konpleksite ak egzijans espesifik pwojè a.",
+    "cta": "Mande yon Pri",
+    "qrDialog": {
+      "title": "Kontakte m sou WhatsApp",
+      "description": "Skane kòd QR la avèk kamera telefòn ou oswa klike sou bouton ki anba a pou louvri WhatsApp.",
+      "button": "Louvri WhatsApp"
+    },
+    "categories": {
+      "web": {
+        "title": "Solisyon Entènèt",
+        "services": {
+          "simple-showcase": {
+            "title": "Sit Vitrin",
+            "description": "Yon prezans sou entènèt ki elegant e pwofesyonèl pou prezante aktivite w. Solisyon ideyal pou yon enpak rapid epi efikas.",
+            "price": "$20 - $40 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Sit Vitrin' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "whatsapp-qr": {
+            "title": "Paj QR pou WhatsApp",
+            "description": "Yon paj wèb ki senp, ou ka jwenn li ak yon kòd QR, pou voye kliyan ou yo dirèkteman nan yon konvèsasyon WhatsApp.",
+            "price": "$10 - $20 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Paj QR pou WhatsApp' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "advanced-landing": {
+            "title": "Paj Vann Avanse",
+            "description": "Yon paj wèb ki gen gwo enpak, ki fèt pou atire nouvo kliyan epi fè biznis ou grandi.",
+            "price": "$40 - $80 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Paj Vann Avanse' la e mwen ta renmen jwenn plis enfòmasyon."
+          }
+        }
+      },
+      "automation": {
+        "title": "Ekonomize Tan & IA",
+        "services": {
+          "telegram-bot": {
+            "title": "Asistan pou Gwoup Telegram",
+            "description": "Yon asistan entèlijan pou gwoup ou a ki ka reponn kesyon epi pataje enfòmasyon otomatikman.",
+            "price": "$30 - $60 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Asistan pou Gwoup Telegram' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "python-script": {
+            "title": "Script Otomatizasyon Travay",
+            "description": "Yon zouti pèsonalize pou jere travay dijital repetitif ou yo, pou fè w ekonomize tan ak enèji.",
+            "price": "$25 - $50 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Otomatizasyon Travay' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "whatsapp-autoresponder": {
+            "title": "Repons IA WhatsApp",
+            "description": "Asire kominikasyon enstantane ak kliyan ou yo gras a yon repons otomatik entelijan ki jere mesaj pou ou 24/7.",
+            "price": "$40 - $80 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Repons Otomatik WhatsApp' la e mwen ta renmen jwenn plis enfòmasyon."
+          }
+        }
+      },
+      "dev": {
+        "title": "Solisyon Pèsonalize",
+        "services": {
+          "php-script": {
+            "title": "Ti Fonksyonalite",
+            "description": "Ajoute yon ti bagay espesyal sou sit ou a, tankou yon fòmilè kontak oswa yon kalkilatris pèsonalize.",
+            "price": "$25 - $50 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Ti Fonksyonalite' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "discord-bot": {
+            "title": "Bòt pou Kominote (Discord)",
+            "description": "Bay kominote w la lavi ak yon bòt pèsonalize pou jwèt, modération, ak fonksyon amizan.",
+            "price": "$40 - $80 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Bòt pou Kominote (Discord)' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "dynamic-app": {
+            "title": "Aplikasyon Entènèt",
+            "description": "Yon aplikasyon konplè, ki fèt sou mezi, ak kont itilizatè, espas pou sere done, ak zouti entèaktif.",
+            "price": "$60 - $120 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Aplikasyon Entènèt' la e mwen ta renmen jwenn plis enfòmasyon."
+          }
+        }
+      },
+      "other": {
+        "title": "Lòt Sèvis Itil",
+        "services": {
+          "pro-flyer": {
+            "title": "Fleyè / Vizyèl Pwofesyonèl",
+            "description": "Konsepsyon fleyè ak vizyèl pwofesyonèl pou kanpay maketing ou, evènman ou, oswa kominikasyon sou rezo sosyal yo.",
+            "price": "$10 - $25 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Fleyè / Vizyèl Pwofesyonèl' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "simple-logo": {
+            "title": "Logo Senp",
+            "description": "Kreye yon idantite vizyèl solid ak yon logo memorab ak pwòp ki reprezante mak ou a pafètman.",
+            "price": "$20 - $50 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Logo Senp' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "social-banner": {
+            "title": "Banyè Rezo Sosyal",
+            "description": "Banyè ki optimize pou Facebook, Twitter, LinkedIn, elatriye, pou asire yon imaj mak ki koeran ak pwofesyonèl.",
+            "price": "$15 - $30 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Banyè Rezo Sosyal' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "tech-consultation": {
+            "title": "Konsèy Estrateji Dijital",
+            "description": "Jwenn konsèy klè sou pi bon zouti dijital pou pwojè w la ak yon plan pou ede w reyisi.",
+            "price": "$35 - $70 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Konsèy Estrateji Dijital' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "security-audit": {
+            "title": "Tcheke Sekirite Sit ou",
+            "description": "Idantifye epi korije feblès sekirite sou sit wèb ou a pou pwoteje done ou ak done itilizatè ou yo.",
+            "price": "$35 - $70 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Tcheke Sekirite Sit ou' la e mwen ta renmen jwenn plis enfòmasyon."
+          },
+          "express-training": {
+            "title": "Fòmasyon pou Demare",
+            "description": "Yon sesyon fòmasyon rapid pou ede w metrize yon zouti dijital espesifik pou biznis ou.",
+            "price": "$20 - $50 USD",
+            "whatsappMessage": "Bonjou! Mwen enterese nan sèvis 'Fòmasyon pou Demare' la e mwen ta renmen jwenn plis enfòmasyon."
+          }
+        }
+      }
+    },
+    "faq": {
+      "badge": "Kesyon?",
+      "title": "Kesyon Ou Yo, Repons Nou Yo",
+      "subtitle": "Men repons pou kèk kesyon moun poze souvan sou sèvis mwen yo.",
+      "q1": {
+        "question": "Ki sèvis ki bon pou biznis mwen an?",
+        "answer": "Sa depann de objektif ou! Si w ap kòmanse, yon 'Sit Vitrin' pafè pou etabli yon prezans pwofesyonèl. Si ou vle ogmante lavant, yon 'Paj Vann Avanse' se ideyal. Pou ekonomize tan, konsidere sèvis 'Otomatizasyon Travay' oswa 'Repons IA' nou yo. Pi bon fason pou konnen se mande yon pri, epi nou ka diskite sou bezwen espesifik ou yo."
+      },
+      "q2": {
+        "question": "Èske ou ka entegre sistèm peman nan sit wèb mwen an?",
+        "answer": "Wi, absoliman. Mwen ka entegre pòtay peman popilè ak an sekirite tankou Stripe oswa PayPal nan sit wèb ou a, kit se pou yon platfòm e-commerce, yon sistèm anrjistreman, oswa yon aplikasyon pèsonalize. Sekirite ak fyab se pi gwo priyorite mwen."
+      },
+      "q3": {
+        "question": "Kijan ou jere demann pou fonksyonalite pèsonalize?",
+        "answer": "Mwen renmen bati fonksyonalite pèsonalize! Nou pral kòmanse avèk yon diskisyon detaye pou konprann fonksyonalite ou bezwen an. Apre sa, m ap ba ou yon pwopozisyon teknik ak yon estimasyon pri. Yon fwa apwouve, mwen pral bati ak entegre fonksyonalite a nan sit ki egziste deja ou a oswa kòm yon pati nan yon nouvo pwojè."
+      },
+      "q4": {
+        "question": "Èske sit wèb ou yo adaptab pou mobil?",
+        "answer": "100%. Chak sit wèb mwen bati se totalman adaptab, sa vle di li pral parèt ak fonksyone pafètman sou tout aparèy, tankou òdinatè, tablèt, ak smartphones. Yon eksperyans mobil san pwoblèm enpòtan anpil pou angajman itilizatè ak SEO."
+      }
+    }
+  }
+}
